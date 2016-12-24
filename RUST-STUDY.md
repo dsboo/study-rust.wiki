@@ -22,3 +22,6 @@ cargo build --release
 ### 러스트 라이브러리 모음
 
 https://crates.io/ // https://mvnrepository.com와 같이 라이브러리명과 버전 dependency를 관리함
+
+### 크레이트 crate
+러스트에서 라이브러리를 패키징하는 단위, java의 jar와 같음
