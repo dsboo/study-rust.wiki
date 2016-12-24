@@ -16,6 +16,8 @@ cargo build
 #### 러스트 프로젝트 실행
 cargo run
 
+
+
 #### 러스트 프로젝트 배포
 cargo build --release
 
@@ -25,3 +27,9 @@ https://crates.io/ // https://mvnrepository.com와 같이 라이브러리명과 
 
 ### 크레이트 crate
 러스트에서 라이브러리를 패키징하는 단위, java의 jar와 같음
+
+#### Cargo.lock
+
+Cargo.toml의 dependency에 =0.3.0과 같이 명시하지 않으면 cargo는 시멘틱버저닝에 의해 0.3.X 버전대의 최신버전을 가져오면서
+Cargo.lock에 해당 최신버전을 기록한다.그래서 다시 빌드를 할때 해당 버전보다 최신버전이 있다라도 Cargo.lock이 생성될 당시에 버전으로
+컴파일하여 의존성이 깨질 가능성을 방지해준다.
