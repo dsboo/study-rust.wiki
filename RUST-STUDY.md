@@ -46,3 +46,11 @@ Cargo.toml 버저닝 명시
 
 러스트에선 Box<T> 를 통해 힙에 메모리를 할당할수 있습니다.
 러스트는 힙의 메모리가 사용이 끝나면 자동적으로 사라지나, drop으로 명시적으로 해제할 수 있다.
+
+### 반복자 어댑터 (Iterator adapters)
+
+함수형 프로그래밍의 map함수
+
+### 소비자(Consumers)
+
+함수형 프로그래밍의 종단 연산 (etc, fold, foreach, collect, fold 등)
