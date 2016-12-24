@@ -18,3 +18,7 @@ cargo run
 
 #### 러스트 프로젝트 배포
 cargo build --release
+
+### 러스트 라이브러리 모음
+
+https://crates.io/ // https://mvnrepository.com와 같이 라이브러리명과 버전 dependency를 관리함
