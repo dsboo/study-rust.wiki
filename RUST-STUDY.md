@@ -49,7 +49,7 @@ Cargo.toml 버저닝 명시
 
 ### 반복자 어댑터 (Iterator adapters)
 
-함수형 프로그래밍의 map함수
+함수형 프로그래밍의 map, filter
 
 ### 소비자(Consumers)
 
