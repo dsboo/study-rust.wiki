@@ -54,3 +54,71 @@ Cargo.toml 버저닝 명시
 ### 소비자(Consumers)
 
 함수형 프로그래밍의 종단 연산 (etc, fold, foreach, collect, fold 등)
+
+### 기본형
+
+bool 1byte true false
+char 4byte unicode(UTF-8) 1문자
+
+#### 산술형 
+
+
+    i8
+    i16
+    i32
+    i64
+    u8
+    u16
+    u32
+    u64
+    isize - 가변크기형, 머신의 bit수에 따라 달라짐, 64bit CPU / OS이면 8byte
+    usize - 가변크기형, 머신의 bit수에 따라 달라짐, 64bit CPU / OS이면 8byte
+    f32 4byte 부동소수점형
+    f64 8byte 부동소수점형
+
+#### 배열
+
+let a = [1, 2, 3]; // a: [i32; 3]
+let mut m = [1, 2, 3]; // m: [i32; 3]
+
+#### 슬라이스
+
+다른 데이터의 일부
+
+let a = [0, 1, 2, 3, 4];
+let middle = &a[1..4]; // A slice of a: just the elements 1, 2, and 3
+let complete = &a[..]; // A slice containing all of the elements in a
+
+#### str
+
+str 타입은 가장 기본적인 문자열 타입입니다. unsized type
+
+#### 튜플
+
+튜플은 다음과 같이, 고정 크기의 순서가 있는 목록입니다:
+let x: (i32, &str) = (1, "hello");
+
+let mut x = (1, 2); // x: (i32, i32)
+let y = (2, 3); // y: (i32, i32)
+
+x = y;
+
+let (x, y, z) = (1, 2, 3);
+
+println!("x is {}", x);
+
+##### 튜플 인덱싱
+
+let tuple = (1, 2, 3);
+
+let x = tuple.0;
+let y = tuple.1;
+let z = tuple.2;
+
+println!("x is {}", x);
+
+#### 함수
+
+함수또한 타입으로 취급한다.
+fn foo(x: i32) -> i32 { x }
+let x: fn(i32) -> i32 = foo;
