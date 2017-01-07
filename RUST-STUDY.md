@@ -138,4 +138,23 @@ vi ~/.vimrc
 setlocal tags=./rusty-tags.vi;/,$RUST_SRC_PATH/rusty-tags.vi
 autocmd BufWrite *.rs :silent exec "!rusty-tags vi --start-dir=" . expand('%:p:h') . "&"
 
-위와 같이 한다. 플러그인 설정은 .vim 파일에 filetype plugin on 를 추가하면 된다고 나와있으나 잘 되지 않음..;
+위와 같이 한다. 플러그인 설정은 .vim 파일에 filetype plugin on 를 추가하면 된다고 나와있으나 잘 되지 않음..;;
+
+#### 러스트 vim 설정 
+https://github.com/ivanceras/rust-vim-setup
+
+위 설정 시 단축키
+
+````
+
+CTRL-t  - Open/Close the files tab
+CTRL-n  - Toggle relative / absolute numbering
+CTRL-ww - Switch between the files tab and the main window
+F2      - Focus cursor to files tab
+<Enter> - open the focused files/directory, duh!
+h,j,k,l - navigate the cursor left, down, up, right respectively
+i       - insert mode, you can start typing in your code.
+<ESC>   - back to default mode, where you can issue commands in vi
+:w      - write/save the file, you are editing
+:wqa    - save the file, then quit the editor closing vi including the files tab
+````
