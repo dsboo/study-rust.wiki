@@ -126,3 +126,16 @@ let x: fn(i32) -> i32 = foo;
 #### 테스트 코드 실행방법
 
 cargo run --example [test name]
+
+#### rust tags  파일 생성
+
+https://github.com/dan-t/rusty-tags
+
+단, vim  설정에서 ftplugin 설정이 잘 먹지 않는다면
+
+vi ~/.vimrc
+
+setlocal tags=./rusty-tags.vi;/,$RUST_SRC_PATH/rusty-tags.vi
+autocmd BufWrite *.rs :silent exec "!rusty-tags vi --start-dir=" . expand('%:p:h') . "&"
+
+위와 같이 한다. 플러그인 설정은 .vim 파일에 filetype plugin on 를 추가하면 된다고 나와있으나 잘 되지 않음..;
