@@ -122,3 +122,7 @@ println!("x is {}", x);
 함수또한 타입으로 취급한다.
 fn foo(x: i32) -> i32 { x }
 let x: fn(i32) -> i32 = foo;
+
+#### 테스트 코드 실행방법
+
+cargo run --example [test name]
